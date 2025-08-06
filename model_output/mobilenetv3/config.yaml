@@ -1,0 +1,12 @@
+dataset:
+  path: OD-WeaponDetection-master/image_detection_dataset
+model:
+  num_classes: 2
+  pretrained: true
+  save_dir: model_outputs/mobilenetv3
+training:
+  batch_size: 32
+  learning_rate: 0.001
+  num_epochs: 100
+  num_workers: 4
+  weight_decay: 0.0001
